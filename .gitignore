@@ -221,3 +221,48 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# =========================================
+# Project-specific ignore rules
+# =========================================
+
+# Python virtual environments
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Snowflake credentials and private keys
+*.pem
+*.p8
+*.key
+.snowflake/
+
+# dbt credentials
+profiles.yml
+
+# dbt generated files
+target/
+dbt_packages/
+logs/
+.user.yml
+
+# Local development data
+data/raw/
+data/processed/
+data/exports/
+
+# Power BI temporary files
+*.tmp
+*.pbi/localSettings.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Personal IDE settings
+.vscode/
+.idea/
