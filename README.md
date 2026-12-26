@@ -173,13 +173,16 @@ during their respective implementation phases.
 - [SQL Style Guide](docs/SQL_STYLE_GUIDE.md)
 - [Contribution Guidelines](CONTRIBUTING.md)
 - [Changelog](CHANGELOG.md)
+- [Business Requirements](docs/business/BUSINESS_REQUIREMENTS.md)
+- [Business Glossary](docs/business/BUSINESS_GLOSSARY.md)
+- [Source System Inventory](docs/data_dictionary/SOURCE_SYSTEMS.md)
 
 ## 12. Project Status
 
 | Phase | Status |
 |---|---|
-| Repository and development setup | In progress |
-| Business requirements | Planned |
+| Repository and development setup | Completed |
+| Business requirements | In progress |
 | Snowflake infrastructure | Planned |
 | dbt configuration | Planned |
 | Data ingestion | Planned |

@@ -18,3 +18,7 @@ The project follows Semantic Versioning.
 - Project documentation.
 - Contribution guidelines.
 - Pull request template.
+- Business requirements and acceptance scenarios.
+- Private credit business glossary.
+- Source system inventory and ownership definitions.
+- Source of record and reconciliation requirements.
